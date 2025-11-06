@@ -1,16 +1,1 @@
-# Large and unwanted files
-mlruns/
-data/
-__pycache__/
-*.h5
-*.pkl
-*.pt
-*.tflite
-*.jpg
-*.jpeg
-*.png
-*.mp4
-*.avi
-*.zip
-*.tar
-Plant_Disease_Classification/New Plant Diseases Dataset*/
+tfenv/
